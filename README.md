@@ -101,3 +101,21 @@ Assistant Professor, Computer Science
 - Hyperparameter optimization
 - Explainable AI using SHAP
 - Web-based prediction interface
+
+## Results and Visualizations
+
+### 1. House Price Distribution
+
+![House Price Distribution](images/house_price_distribution.png)
+
+### 2. Correlation Heatmap
+
+![Correlation Heatmap](images/correlation_heatmap.png)
+
+### 3. Actual vs Predicted Prices
+
+![Actual vs Predicted](images/actual_vs_predicted.png)
+
+### 4. Feature Importance
+
+![Feature Importance](images/feature_importance.png)
